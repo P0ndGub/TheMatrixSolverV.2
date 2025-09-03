@@ -131,8 +131,8 @@
         }
 
              function WordToNumbers(word) {
-            return word.split("").map(ch => {
-                if (/[A-Z]/i.test(ch)) return ch.toUpperCase().charCodeAt(0)-64;
+            return word.toUpperCase().split("").map(ch => {
+                if (ch >= "A" && ch <= "Z") return ch.charCodeAt(0) - 64;
                 else if (ch===" ") return 27;
                 else if (ch===".") return 28;
                 else if (ch==="!") return 29;
